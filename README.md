@@ -12,6 +12,9 @@
     <a href="https://github.com/kolmipilot/kolmidircm/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmidircm.svg?style=flat-square&label=Issues" alt="kolmipilot's AH-1Z DIRCM Issues">
     </a>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3867637510">
+        <img src="https://img.shields.io/steam/downloads/3867637510.svg?style=flat-square&label=Downloads" alt="kolmipilot's AH-1Z DIRCM Downloads">
+    </a>
     <a href="https://github.com/kolmipilot/kolmidircm/blob/main/LICENSE.md">
         <img src="https://files.bistudio.com/public/05cc43a8-c3a7-4355-b138-1a6b5a557da8-1" alt="kolmipilot's AH-1Z DIRCM License">
     </a>
@@ -25,6 +28,8 @@
 </p>
 
 **kolmipilot's AH-1Z DIRCM** adds a laser jammer against IR guided missiles to Peral's AH-1Z Viper. It works like the DIRCM pod from the base game, but it is built into the airframe and takes no pylon.
+
+Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3867637510) or from the [GitHub releases](https://github.com/kolmipilot/kolmidircm/releases/latest).
 
 ## Features
 
