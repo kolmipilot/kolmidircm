@@ -7,7 +7,7 @@
 <h1 align="center">kolmipilot's AH-1Z DIRCM</h1>
 <p align="center">
     <a href="https://github.com/kolmipilot/kolmidircm/releases/latest">
-        <img src="https://img.shields.io/badge/Version-1.1.0-blue?style=flat-square" alt="kolmipilot's AH-1Z DIRCM Version">
+        <img src="https://img.shields.io/badge/Version-1.1.1-blue?style=flat-square" alt="kolmipilot's AH-1Z DIRCM Version">
     </a>
     <a href="https://github.com/kolmipilot/kolmidircm/issues">
         <img src="https://img.shields.io/github/issues-raw/kolmipilot/kolmidircm.svg?style=flat-square&label=Issues" alt="kolmipilot's AH-1Z DIRCM Issues">

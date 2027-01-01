@@ -25,5 +25,6 @@ if (GVAR(lasers) isEqualTo []) exitWith {
 {
     _x params ["_vehicle", "_position", "_missile"];
     private _headPos = _vehicle modelToWorldVisualWorld _position;
-    drawLaser [_headPos, _headPos vectorFromTo getPosWorldVisual _missile, [100, 0, 0], [], 5, 0.4, -1, true];
+    // No dot: a beam that is blocked by the own airframe would end in a huge glare there
+    drawLaser [_headPos, _headPos vectorFromTo getPosWorldVisual _missile, [100, 0, 0], [], 0, 0.4, -1, true];
 } forEach GVAR(lasers);
