@@ -36,6 +36,7 @@ Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetail
 * **Four laser heads:** They sit in the missile warning sensor housings, two on the sides of the nose and two on the tail boom. On the real helicopter the AN/AAQ-45 DAIRCM takes over the places of the AN/AAR-47 sensors.
 * **Automatic:** Each head points its laser at the closest IR guided missile it sees and breaks the missile's lock after 1.5 s. The crew does not have to do anything, and it also works for AI.
 * **Deflection:** A jammed missile turns 3 degrees off its course, so it also misses a helicopter that hovers or flies straight.
+* **Not perfect:** By default 10 % of the missiles resist the jammer and keep their lock. The chance is a CBA setting from 0 to 100 %, decided once for each missile.
 * **Same reach as the pod of the base game:** Missiles are detected within 2000 m and jammed within 1500 m.
 * **IR laser:** The beams are only visible with night vision.
 
@@ -47,6 +48,8 @@ Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetail
 * Tested with one client on a dedicated server. Not yet tested with several players at once.
 
 ## For mission makers
+
+The chance to jam a missile is in the CBA settings under **kolmipilot's AH-1Z DIRCM**. It is a server setting. At 100 % every missile the heads can lock is jammed.
 
 Turn the system off for one helicopter:
 

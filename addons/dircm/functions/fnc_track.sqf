@@ -69,7 +69,9 @@ if (!isNull _vehicle) then {
 
     if (_inLaserRange && CBA_missionTime >= _lockTime) then {
         TRACE_2("jam",_forEachIndex,_newTarget);
-        [QGVAR(jam), [_newTarget, _deflectAngle], _newTarget] call CBA_fnc_targetEvent;
+        if !(_newTarget getVariable [QGVAR(resists), false]) then {
+            [QGVAR(jam), [_newTarget, _deflectAngle], _newTarget] call CBA_fnc_targetEvent;
+        };
         _lockTime = CBA_missionTime + _lockDuration;
     };
 

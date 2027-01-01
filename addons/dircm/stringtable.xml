@@ -4,5 +4,13 @@
         <Key ID="STR_KOLMIDIRCM_DIRCM_DisplayName">
             <English>DIRCM</English>
         </Key>
+        <Key ID="STR_KOLMIDIRCM_DIRCM_JamChance">
+            <English>Chance to jam a missile</English>
+            <Polish>Szansa na zmylenie rakiety</Polish>
+        </Key>
+        <Key ID="STR_KOLMIDIRCM_DIRCM_JamChance_Tooltip">
+            <English>Decided once for each missile. If it fails, the laser still points at the missile, but the missile keeps its lock.</English>
+            <Polish>Losowana raz dla każdej rakiety. Gdy się nie uda, laser dalej świeci na rakietę, ale rakieta nie gubi celu.</Polish>
+        </Key>
     </Package>
 </Project>

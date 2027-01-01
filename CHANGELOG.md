@@ -2,6 +2,10 @@
 
 Versions follow `major.minor.patch`.
 
+## 1.1.0 - 2027-01-01
+
+- CBA setting for the chance to jam a missile, decided once for each missile. The default is 90 %, before it was always 100 %
+
 ## 1.0.0 - 2027-01-01
 
 First release.

@@ -26,6 +26,11 @@ if (isNull _missile || {!local _vehicle}) exitWith {};
 if !(_vehicle getVariable [QGVAR(enabled), true]) exitWith {};
 if (getNumber (configFile >> "CfgAmmo" >> _ammo >> "irLock") <= 0) exitWith {};
 
+// Rolled once per missile. The heads try again and again, a roll for each try would end up close to 100 %
+if (isNil {_missile getVariable QGVAR(resists)}) then {
+    _missile setVariable [QGVAR(resists), random 1 >= GVAR(jamChance)];
+};
+
 private _tracked = _vehicle getVariable [QGVAR(tracked), []];
 private _isRunning = _tracked isNotEqualTo [];
 _tracked pushBackUnique _missile;
