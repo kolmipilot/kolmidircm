@@ -23,22 +23,7 @@ params ["_args", "_pfhID"];
 _args params ["_vehicle", "_heads", "_settings"];
 _settings params ["_sensorAngle", "_sensorRange", "_laserAngle", "_laserRange", "_lockDuration", "_deflectAngle"];
 
-// A missile that lost its lock stays tracked until it has flown past, it could lock on again
-private _tracked = [];
-if (alive _vehicle && {local _vehicle}) then {
-    _tracked = (_vehicle getVariable [QGVAR(tracked), []]) select {
-        alive _x && {
-            missileTarget _x isEqualTo _vehicle || {
-                private _relDir = _x getRelDir _vehicle;
-                _relDir <= 90 || _relDir >= 270
-            }
-        }
-    };
-};
-
-if (!isNull _vehicle) then {
-    _vehicle setVariable [QGVAR(tracked), _tracked];
-};
+private _tracked = _vehicle call FUNC(updateTracked);
 
 {
     _x params ["_position", "_direction", "_target", "_lockTime", "_laserOn"];

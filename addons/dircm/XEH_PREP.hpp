@@ -5,3 +5,4 @@ PREP(initSettings);
 PREP(jam);
 PREP(setLaser);
 PREP(track);
+PREP(updateTracked);
