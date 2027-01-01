@@ -1,0 +1,13 @@
+author = "kolmipilot";
+name = "kolmipilot's AH-1Z DIRCM";
+description = "kolmipilot's AH-1Z DIRCM - Version TMP_VERSION";
+overview = "";
+overviewPicture = "logo_kolmidircm_ca.paa";
+picture = "logo_kolmidircm_ca.paa";
+logo = "logo_kolmidircm_ca.paa";
+logoOver = "logo_kolmidircm_ca.paa";
+logoSmall = "logo_kolmidircm_ca.paa";
+tooltip = "kolmipilot's AH-1Z DIRCM";
+tooltipOwned = "kolmipilot's AH-1Z DIRCM Owned";
+actionName = "GitHub";
+action = "https://github.com/kolmipilot/kolmidircm";

@@ -1,0 +1,21 @@
+name = "kolmipilot's AH-1Z DIRCM"
+author = "kolmipilot"
+prefix = "kolmidircm"
+mainprefix = "z"
+[version]
+path = "addons/main/script_version.hpp"
+git_hash = 0
+[files]
+include = [
+    "mod.cpp",
+    "meta.cpp",
+    "logo_kolmidircm_ca.paa",
+    "LICENSE.md",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+]
+exclude = []
+[hemtt.release]
+folder = "kolmipilot's AH-1Z DIRCM"
+[properties]
+author = "kolmipilot"

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "a3ref": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "a3ref-mcp"]
+    }
+  }
+}

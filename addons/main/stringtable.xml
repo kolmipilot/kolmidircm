@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="KOLMIDIRCM">
+    <Package name="Main">
+        <Key ID="STR_KOLMIDIRCM_Main_DisplayName">
+            <English>Main</English>
+        </Key>
+        <Key ID="STR_KOLMIDIRCM_Main_Url">
+            <English>https://github.com/kolmipilot/kolmidircm</English>
+        </Key>
+    </Package>
+</Project>

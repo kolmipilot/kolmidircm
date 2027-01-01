@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="KOLMIDIRCM">
+    <Package name="DIRCM">
+        <Key ID="STR_KOLMIDIRCM_DIRCM_DisplayName">
+            <English>DIRCM</English>
+        </Key>
+    </Package>
+</Project>
