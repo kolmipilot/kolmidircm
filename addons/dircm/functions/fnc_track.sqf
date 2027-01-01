@@ -46,29 +46,18 @@ if (!isNull _vehicle) then {
     private _headPos = _vehicle modelToWorldVisualWorld _position;
     private _headDir = _vehicle vectorModelToWorldVisual _direction;
 
-    private _closest = objNull;
-    private _closestDistance = _sensorRange;
-    {
-        private _missilePos = getPosWorldVisual _x;
-        private _distance = _headPos vectorDistance _missilePos;
-        if (_distance <= _closestDistance && {acos (_headDir vectorCos (_missilePos vectorDiff _headPos)) <= _sensorAngle}) then {
-            _closest = _x;
-            _closestDistance = _distance;
-        };
-    } forEach _tracked;
+    // Stay on the current target while the sensors see nothing, unless it is not tracked any more
+    private _newTarget = [_headPos, _headDir, _tracked, _sensorRange, _sensorAngle] call FUNC(findMissile);
+    if (isNull _newTarget && {_target in _tracked}) then {
+        _newTarget = _target;
+    };
 
-    private _newTarget = [_closest, _target] select (isNull _closest);
-    private _inLaserRange = false;
+    private _toTarget = getPosWorldVisual _newTarget vectorDiff _headPos;
+    private _inLaserRange = !isNull _newTarget && {vectorMagnitude _toTarget <= _laserRange};
 
-    if (_newTarget in _tracked) then {
-        private _toTarget = getPosWorldVisual _newTarget vectorDiff _headPos;
-        _inLaserRange = vectorMagnitude _toTarget <= _laserRange;
-        if (_inLaserRange && {acos (_headDir vectorCos _toTarget) > _laserAngle}) then {
-            _newTarget = objNull;
-            _inLaserRange = false;
-        };
-    } else {
+    if (_inLaserRange && {acos (_headDir vectorCos _toTarget) > _laserAngle}) then {
         _newTarget = objNull;
+        _inLaserRange = false;
     };
 
     private _isNewTarget = _newTarget isNotEqualTo _target;
@@ -78,7 +67,7 @@ if (!isNull _vehicle) then {
         _lockTime = CBA_missionTime + _lockDuration;
     };
 
-    if (_inLaserRange && {CBA_missionTime >= _lockTime}) then {
+    if (_inLaserRange && CBA_missionTime >= _lockTime) then {
         TRACE_2("jam",_forEachIndex,_newTarget);
         [QGVAR(jam), [_newTarget, _deflectAngle], _newTarget] call CBA_fnc_targetEvent;
         _lockTime = CBA_missionTime + _lockDuration;
